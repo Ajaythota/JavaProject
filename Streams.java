@@ -20,6 +20,7 @@ import java.util.stream.*;
            //System.out.println(" Stream 1 "+ stream1);
             stream1.forEach(System.out::println);
 
+
         // from arrays
         String[] Arr = {"A","B","C"};
         Stream <String> stream2 =Arrays.stream(Arr);

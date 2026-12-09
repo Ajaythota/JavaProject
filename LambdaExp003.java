@@ -17,11 +17,13 @@ public class LambdaExp003 {
         }
 
     }
+
+
 //Method reference login (::)
     class MethodRef {
 
         static void square(int n){
-            System.out.println ("method refernce " + n*n);
+            System.out.println ("method reference " + n*n);
 
         }
 
@@ -56,6 +58,8 @@ public class LambdaExp003 {
 
         mathOperate add= (a,b)  -> a+b;
         mathOperate multiply= (int a , int b) -> a*b;
+
+
 
 
     System.out.println( " Sum:" + add.operate(3,5));
